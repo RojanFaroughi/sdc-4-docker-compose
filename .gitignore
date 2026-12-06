@@ -169,3 +169,11 @@ data_pdf/
 images/
 
 .DS_Store
+
+# Private credentials
+.env.local
+
+# Python environment and cache
+.venv/
+__pycache__/
+*.pyc
